@@ -2,6 +2,8 @@
 
 Curated & converted Antigravity Plugins based on the open-source Claude skills from [Claude 42 個外掛安裝清單](https://jasonxtsai.github.io/pages/jason/claude-42-plugins.html).
 
+> 📖 **繁體中文完整外掛清單、功用說明與實戰舉例**：請直接閱讀 [**GUIDE.zh-TW.md**](./GUIDE.zh-TW.md)（包含 12 大模組教學、4 套跨外掛組合技，以及全部 **161 個 Skills ＋ 9 個 Agents** 速查清冊）。
+
 Organized into 3 thematic Antigravity plugins so each category can be enabled or disabled independently:
 
 ## Plugins Included
