@@ -1,0 +1,12 @@
+{
+  "name": "claude-dev-workflows",
+  "displayName": "Claude Dev Workflows",
+  "version": "1.0.0",
+  "description": "Engineering workflows, planning, TDD, debugging, code review, token compression, and skill discovery converted from obra/superpowers, garrytan/gstack, JuliusBrussee/caveman, and vercel-labs/skills.",
+  "repository": "https://github.com/m0058/antigravity-claude-plugins",
+  "suggestedPrompts": [
+    "Brainstorm and write an implementation plan before coding this feature",
+    "Run a systematic debugging and code review pass on my changes",
+    "Switch to concise caveman mode to save tokens during this session"
+  ]
+}

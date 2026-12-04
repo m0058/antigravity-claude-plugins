@@ -1,0 +1,12 @@
+{
+  "name": "claude-research-writing",
+  "displayName": "Claude Research & Writing",
+  "version": "1.0.0",
+  "description": "Recent 30-day trend research and natural human-sounding writing skills converted from mvanhorn/last30days-skill and blader/humanizer.",
+  "repository": "https://github.com/m0058/antigravity-claude-plugins",
+  "suggestedPrompts": [
+    "Research what people have been saying about this topic over the last 30 days",
+    "Humanize this draft to remove AI-sounding phrasing and clichés",
+    "Summarize recent discussions and rewrite the takeaways in a natural voice"
+  ]
+}

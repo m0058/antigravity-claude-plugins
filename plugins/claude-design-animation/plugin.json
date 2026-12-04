@@ -1,0 +1,12 @@
+{
+  "name": "claude-design-animation",
+  "displayName": "Claude Design & Animation",
+  "version": "1.0.0",
+  "description": "UI/UX design systems, visual taste, motion engineering, HTML video (HyperFrames), and React video (Remotion) converted from ui-ux-pro-max-skill, impeccable, taste-skill, emilkowalski/skills, hyperframes, and remotion-dev/skills.",
+  "repository": "https://github.com/m0058/antigravity-claude-plugins",
+  "suggestedPrompts": [
+    "Design a polished, non-generic landing page with refined spacing and hierarchy",
+    "Audit and improve UI micro-interactions and animation performance",
+    "Build an animated product demo video using HyperFrames or Remotion"
+  ]
+}
